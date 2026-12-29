@@ -4,7 +4,7 @@
 
 我用 Three.js 和 Blender 搭建可以在浏览器里漫游的中国山岳与古建。沿十八盘登泰山，穿过午门看故宫，或在平遥南大街等一盏灯亮起。
 
-**[进入三维作品集 ↗](https://ironadd.github.io/)**　·　[从接引殿上金顶](https://ironadd.github.io/emeishan-3d/#jieyin/walk/1/0)　·　[下载四山图册](https://github.com/ironadd/emeishan-3d/releases/download/v1.2.0/mountain-atlas.html)
+**[进入三维作品集 ↗](https://ironadd.github.io/)**　·　[查找 217 条游线](https://ironadd.github.io/#routes)　·　[从接引殿上金顶](https://ironadd.github.io/emeishan-3d/#jieyin/walk/1/0)　·　[下载四山图册](https://github.com/ironadd/emeishan-3d/releases/download/v1.2.0/mountain-atlas.html)
 
 <table>
 <tr>
@@ -46,9 +46,22 @@
 <tr>
 <td width="25%" align="center"><a href="https://ironadd.github.io/longhushan-3d/"><img alt="龙虎山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/longhushan.webp"><br><strong>龙虎山</strong></a> · <a href="https://github.com/ironadd/longhushan-3d">源码</a></td>
 <td width="25%" align="center"><a href="https://ironadd.github.io/gonggashan-3d/"><img alt="贡嘎山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/gonggashan.webp"><br><strong>贡嘎山</strong></a> · <a href="https://github.com/ironadd/gonggashan-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/danxiashan-3d/"><img alt="丹霞山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/danxiashan.webp"><br><strong>丹霞山</strong></a> · <a href="https://github.com/ironadd/danxiashan-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/putuoshan-3d/"><img alt="普陀山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/putuoshan.webp"><br><strong>普陀山</strong></a> · <a href="https://github.com/ironadd/putuoshan-3d">源码</a></td>
+</tr>
+<tr>
+<td width="25%" align="center"><a href="https://ironadd.github.io/zhangye-danxia-3d/"><img alt="张掖七彩丹霞三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/zhangye-danxia.webp"><br><strong>张掖七彩丹霞</strong></a> · <a href="https://github.com/ironadd/zhangye-danxia-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/qingchengshan-3d/"><img alt="青城山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/qingchengshan.webp"><br><strong>青城山</strong></a> · <a href="https://github.com/ironadd/qingchengshan-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/nanyue-hengshan-3d/"><img alt="南岳衡山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/nanyue-hengshan.webp"><br><strong>南岳衡山</strong></a> · <a href="https://github.com/ironadd/nanyue-hengshan-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/daocheng-yading-3d/"><img alt="稻城亚丁三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/daocheng-yading.webp"><br><strong>稻城亚丁</strong></a> · <a href="https://github.com/ironadd/daocheng-yading-3d">源码</a></td>
+</tr>
+<tr>
+<td width="25%" align="center"><a href="https://ironadd.github.io/mingshashan-3d/"><img alt="鸣沙山月牙泉三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/mingshashan.webp"><br><strong>鸣沙山月牙泉</strong></a> · <a href="https://github.com/ironadd/mingshashan-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/qiyunshan-3d/"><img alt="齐云山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/qiyunshan.webp"><br><strong>齐云山</strong></a> · <a href="https://github.com/ironadd/qiyunshan-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/tianshan-tianchi-3d/"><img alt="天山天池三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/tianshan-tianchi.webp"><br><strong>天山天池</strong></a> · <a href="https://github.com/ironadd/tianshan-tianchi-3d">源码</a></td>
 </tr>
 </table>
 
-[浏览全部 26 个场景](https://ironadd.github.io/#works)　·　打开作品集里的「模型下载」，可获取 23 个景点的 Blender 工程与 GLB 模型。
+[浏览全部 35 个场景](https://ironadd.github.io/#works)　·　打开作品集里的「模型下载」，可获取 32 个景点的 Blender 工程与 GLB 模型。
 
 <sub>题图由 ImageGen 生成，作品预览取自各自三维场景。项目采用 AI 辅助创作，原创代码与模型以 MIT 开源。地形及第三方资源的使用条件请见各仓库与<a href="https://github.com/ironadd/ironadd.github.io#来源与许可">署名说明</a>。</sub>
