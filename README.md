@@ -31,8 +31,14 @@
 <td width="25%" align="center"><a href="https://ironadd.github.io/songshan-3d/"><img alt="嵩山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/songshan.webp"><br><strong>嵩山</strong></a> · <a href="https://github.com/ironadd/songshan-3d">源码</a></td>
 <td width="25%" align="center"><a href="https://ironadd.github.io/yulongxueshan-3d/"><img alt="玉龙雪山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/yulongxueshan.webp"><br><strong>玉龙雪山</strong></a> · <a href="https://github.com/ironadd/yulongxueshan-3d">源码</a></td>
 </tr>
+<tr>
+<td width="25%" align="center"><a href="https://ironadd.github.io/sanqingshan-3d/"><img alt="三清山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/sanqingshan.webp"><br><strong>三清山</strong></a> · <a href="https://github.com/ironadd/sanqingshan-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/wutaishan-3d/"><img alt="五台山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/wutaishan.webp"><br><strong>五台山</strong></a> · <a href="https://github.com/ironadd/wutaishan-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/jiuzhaigou-3d/"><img alt="九寨沟三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/jiuzhaigou.webp"><br><strong>九寨沟</strong></a> · <a href="https://github.com/ironadd/jiuzhaigou-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/meilixueshan-3d/"><img alt="梅里雪山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/meilixueshan.webp"><br><strong>梅里雪山</strong></a> · <a href="https://github.com/ironadd/meilixueshan-3d">源码</a></td>
+</tr>
 </table>
 
-[浏览全部 16 个场景](https://ironadd.github.io/#works)　·　打开作品集里的「模型下载」，可获取 13 个景点的 Blender 工程与 GLB 模型。
+[浏览全部 20 个场景](https://ironadd.github.io/#works)　·　打开作品集里的「模型下载」，可获取 17 个景点的 Blender 工程与 GLB 模型。
 
 <sub>题图由 ImageGen 生成，作品预览取自各自三维场景。项目采用 AI 辅助创作，原创代码与模型以 MIT 开源。地形及第三方资源的使用条件请见各仓库与<a href="https://github.com/ironadd/ironadd.github.io#来源与许可">署名说明</a>。</sub>
