@@ -43,8 +43,12 @@
 <td width="25%" align="center"><a href="https://ironadd.github.io/jiuhuashan-3d/"><img alt="九华山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/jiuhuashan.webp"><br><strong>九华山</strong></a> · <a href="https://github.com/ironadd/jiuhuashan-3d">源码</a></td>
 <td width="25%" align="center"><a href="https://ironadd.github.io/siguniangshan-3d/"><img alt="四姑娘山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/siguniangshan.webp"><br><strong>四姑娘山</strong></a> · <a href="https://github.com/ironadd/siguniangshan-3d">源码</a></td>
 </tr>
+<tr>
+<td width="25%" align="center"><a href="https://ironadd.github.io/longhushan-3d/"><img alt="龙虎山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/longhushan.webp"><br><strong>龙虎山</strong></a> · <a href="https://github.com/ironadd/longhushan-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/gonggashan-3d/"><img alt="贡嘎山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/gonggashan.webp"><br><strong>贡嘎山</strong></a> · <a href="https://github.com/ironadd/gonggashan-3d">源码</a></td>
+</tr>
 </table>
 
-[浏览全部 24 个场景](https://ironadd.github.io/#works)　·　打开作品集里的「模型下载」，可获取 21 个景点的 Blender 工程与 GLB 模型。
+[浏览全部 26 个场景](https://ironadd.github.io/#works)　·　打开作品集里的「模型下载」，可获取 23 个景点的 Blender 工程与 GLB 模型。
 
 <sub>题图由 ImageGen 生成，作品预览取自各自三维场景。项目采用 AI 辅助创作，原创代码与模型以 MIT 开源。地形及第三方资源的使用条件请见各仓库与<a href="https://github.com/ironadd/ironadd.github.io#来源与许可">署名说明</a>。</sub>
