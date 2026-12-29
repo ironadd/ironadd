@@ -25,8 +25,14 @@
 <td width="25%" align="center"><a href="https://ironadd.github.io/wudangshan-3d/"><img alt="武当山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/wudangshan.webp"><br><strong>武当山</strong></a> · <a href="https://github.com/ironadd/wudangshan-3d">源码</a></td>
 <td width="25%" align="center"><a href="https://ironadd.github.io/beiyue-hengshan-3d/"><img alt="北岳恒山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/beiyue-hengshan.webp"><br><strong>北岳恒山</strong></a> · <a href="https://github.com/ironadd/beiyue-hengshan-3d">源码</a></td>
 </tr>
+<tr>
+<td width="25%" align="center"><a href="https://ironadd.github.io/tianmenshan-3d/"><img alt="天门山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/tianmenshan.webp"><br><strong>天门山</strong></a> · <a href="https://github.com/ironadd/tianmenshan-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/wuyishan-3d/"><img alt="武夷山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/wuyishan.webp"><br><strong>武夷山</strong></a> · <a href="https://github.com/ironadd/wuyishan-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/songshan-3d/"><img alt="嵩山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/songshan.webp"><br><strong>嵩山</strong></a> · <a href="https://github.com/ironadd/songshan-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/yulongxueshan-3d/"><img alt="玉龙雪山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/yulongxueshan.webp"><br><strong>玉龙雪山</strong></a> · <a href="https://github.com/ironadd/yulongxueshan-3d">源码</a></td>
+</tr>
 </table>
 
-[浏览全部 12 个场景](https://ironadd.github.io/#works)　·　打开作品集里的「模型下载」，可获取 9 个景点的 Blender 工程与 GLB 模型。
+[浏览全部 16 个场景](https://ironadd.github.io/#works)　·　打开作品集里的「模型下载」，可获取 13 个景点的 Blender 工程与 GLB 模型。
 
 <sub>题图由 ImageGen 生成，作品预览取自各自三维场景。项目采用 AI 辅助创作，原创代码与模型以 MIT 开源。地形及第三方资源的使用条件请见各仓库与<a href="https://github.com/ironadd/ironadd.github.io#来源与许可">署名说明</a>。</sub>
