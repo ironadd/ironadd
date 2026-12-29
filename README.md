@@ -19,8 +19,14 @@
 <td width="25%" align="center"><a href="https://ironadd.github.io/huashan-3d/"><img alt="华山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/huashan.webp"><br><strong>华山</strong></a> · <a href="https://github.com/ironadd/huashan-3d">源码</a></td>
 <td width="25%" align="center"><a href="https://ironadd.github.io/fujian-tulou-3d/"><img alt="福建土楼三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/tulou.webp"><br><strong>福建土楼</strong></a> · <a href="https://github.com/ironadd/fujian-tulou-3d">源码</a></td>
 </tr>
+<tr>
+<td width="25%" align="center"><a href="https://ironadd.github.io/zhangjiajie-3d/"><img alt="张家界三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/zhangjiajie.webp"><br><strong>张家界</strong></a> · <a href="https://github.com/ironadd/zhangjiajie-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/fanjingshan-3d/"><img alt="梵净山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/fanjingshan.webp"><br><strong>梵净山</strong></a> · <a href="https://github.com/ironadd/fanjingshan-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/wudangshan-3d/"><img alt="武当山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/wudangshan.webp"><br><strong>武当山</strong></a> · <a href="https://github.com/ironadd/wudangshan-3d">源码</a></td>
+<td width="25%" align="center"><a href="https://ironadd.github.io/beiyue-hengshan-3d/"><img alt="北岳恒山三维游览" width="225" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/beiyue-hengshan.webp"><br><strong>北岳恒山</strong></a> · <a href="https://github.com/ironadd/beiyue-hengshan-3d">源码</a></td>
+</tr>
 </table>
 
-[峨眉山](https://github.com/ironadd/emeishan-3d/releases/latest)、[长白山](https://github.com/ironadd/changbaishan-3d/releases/latest)、[黄山](https://github.com/ironadd/huangshan-3d/releases/latest)、[华山](https://github.com/ironadd/huashan-3d/releases/latest)与[福建土楼](https://github.com/ironadd/fujian-tulou-3d/releases/latest)均提供 Blender 工程与 GLB 模型包。
+[浏览全部 12 个场景](https://ironadd.github.io/#works)　·　打开作品集里的「模型下载」，可获取 9 个景点的 Blender 工程与 GLB 模型。
 
 <sub>题图由 ImageGen 生成，作品预览取自各自三维场景。项目采用 AI 辅助创作，原创代码与模型以 MIT 开源。地形及第三方资源的使用条件请见各仓库与<a href="https://github.com/ironadd/ironadd.github.io#来源与许可">署名说明</a>。</sub>
